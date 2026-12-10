@@ -1,0 +1,6 @@
+{
+  "name": "Janaspandana — Bengaluru Civic Accountability Platform",
+  "description": "Community-powered civic issue reporting, prioritization, and citizen-verified accountability platform for Bengaluru, Karnataka.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": []
+}
